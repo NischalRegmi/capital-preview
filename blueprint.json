@@ -1,0 +1,45 @@
+{
+    "$schema":  "https://playground.wordpress.net/blueprint-schema.json",
+    "meta":  {
+                 "title":  "Capital Education website preview",
+                 "description":  "New website preview for internal review.",
+                 "author":  "Capital Education and Migration"
+             },
+    "landingPage":  "/",
+    "preferredVersions":  {
+                              "php":  "8.3",
+                              "wp":  "latest"
+                          },
+    "login":  true,
+    "steps":  [
+                  {
+                      "step":  "setSiteOptions",
+                      "options":  {
+                                      "blogname":  "Capital Education and Migration",
+                                      "blogdescription":  "Registered migration agents in Canberra",
+                                      "permalink_structure":  "/%postname%/"
+                                  }
+                  },
+                  {
+                      "step":  "installTheme",
+                      "themeData":  {
+                                        "resource":  "url",
+                                        "url":  "https://raw.githubusercontent.com/NischalRegmi/capital-preview/main/capital-edu.zip"
+                                    },
+                      "options":  {
+                                      "activate":  true
+                                  }
+                  },
+                  {
+                      "step":  "importWxr",
+                      "file":  {
+                                   "resource":  "url",
+                                   "url":  "https://raw.githubusercontent.com/NischalRegmi/capital-preview/main/capital-education-content.xml"
+                               }
+                  },
+                  {
+                      "step":  "runPHP",
+                      "code":  "<?php require '/wordpress/wp-load.php'; $h = get_page_by_path('home'); $n = get_page_by_path('news'); update_option('show_on_front', 'page'); if ($h) update_option('page_on_front', $h->ID); if ($n) update_option('page_for_posts', $n->ID); $s = get_page_by_path('sample-page'); if ($s) wp_delete_post($s->ID, true); $p = get_posts(array('name' => 'hello-world', 'post_type' => 'post')); if ($p) { wp_update_post(array('ID' => $p[0]->ID, 'post_title' => 'Sample news post (replace me)', 'post_excerpt' => 'A sample news post to show how news appears on the website. Replace or delete it.', 'post_content' => '<!-- wp:paragraph --><p>This is a sample news post so you can see how news looks on the website. Replace it with your own news, or delete it.</p><!-- /wp:paragraph -->')); } flush_rewrite_rules();"
+                  }
+              ]
+}
