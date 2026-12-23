@@ -5,7 +5,7 @@
                  "description":  "New website preview for internal review.",
                  "author":  "Capital Education and Migration"
              },
-    "landingPage":  "/",
+    "landingPage":  "/home-new/",
     "preferredVersions":  {
                               "php":  "8.3",
                               "wp":  "latest"

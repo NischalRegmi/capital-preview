@@ -296,7 +296,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Your application is prepared by agents registered with the Office of the MARA. <mark class="cedu-check">[check: MARN numbers]</mark></p>
+<p>Your application is prepared by agents registered with the Office of the MARA. Nabin Paudel, MARN 2318201.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
@@ -444,7 +444,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p><mark class="cedu-check">[check: street address, suburb, ACT, postcode]</mark><br><a href="tel:1300139478">1300 139 478</a><br><a href="mailto:admin@capitaledu.com.au">admin@capitaledu.com.au</a></p>
+<p>89 Anthony Rolfe Avenue, Gungahlin ACT 2912<br><a href="tel:1300139478">1300 139 478</a><br><a href="mailto:admin@capitaledu.com.au">admin@capitaledu.com.au</a></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"cedu-card-link"} -->
@@ -458,7 +458,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p><a href="tel:+97714012559">+977-01-4012559</a><br><a href="mailto:kathmandu@capitaledu.com.au">kathmandu@capitaledu.com.au</a></p>
+<p><a href="mailto:kathmandu@capitaledu.com.au">kathmandu@capitaledu.com.au</a></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"cedu-card-link"} -->
@@ -524,8 +524,8 @@
 ]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>9001</wp:post_id>
-<wp:post_date>2026-12-07 13:48:40</wp:post_date>
-<wp:post_date_gmt>2026-12-07 02:48:40</wp:post_date_gmt>
+<wp:post_date>2026-12-23 14:20:24</wp:post_date>
+<wp:post_date_gmt>2026-12-23 03:20:24</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name><![CDATA[home]]></wp:post_name>
@@ -540,20 +540,384 @@
 <wp:postmeta><wp:meta_key>rank_math_focus_keyword</wp:meta_key><wp:meta_value><![CDATA[migration agent Canberra]]></wp:meta_value></wp:postmeta>
 </item>
 <item>
+<title><![CDATA[Home (new design)]]></title>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:group {"align":"full","className":"cj cj-hero","layout":{"type":"default"}} -->
+<div class="wp-block-group alignfull cj cj-hero"><!-- wp:group {"className":"cj-say","layout":{"type":"default"}} -->
+<div class="wp-block-group cj-say"><!-- wp:heading {"level":1} -->
+<h1 class="wp-block-heading">Making Australia home takes a few steps. Which one are you on?</h1>
+<!-- /wp:heading -->
+
+<!-- wp:group {"className":"cj-say-side","layout":{"type":"default"}} -->
+<div class="wp-block-group cj-say-side"><!-- wp:paragraph -->
+<p>We’re registered migration agents, with offices in Canberra, Kathmandu and Pokhara. We help you with the step you’re on, and plan the one after it.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/book-appointment/">Talk to an agent</a></div>
+<!-- /wp:button -->
+
+<!-- wp:button {"className":"is-style-outline"} -->
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="/employers/">I’m hiring a worker</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:shortcode -->
+[cedu_journey words="Day one|I graduated!|My first roster|We’re staying|Mum’s here!"]
+<!-- /wp:shortcode -->
+
+<!-- wp:list {"className":"cj-steps"} -->
+<ul class="wp-block-list cj-steps"><!-- wp:list-item -->
+<li><a href="/study-in-australia-from-nepal/"><strong>Coming here</strong>Student, skilled and visitor visas from overseas</a></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><a href="/student-visa-australia/"><strong>Studying</strong>Student (500) and graduate (485) visas</a></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><a href="/employer-sponsored-visas/"><strong>Working</strong>Employer sponsorship, regional visas and DAMA</a></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><a href="/skilled-migration-visas/"><strong>Staying</strong>Permanent residence and citizenship</a></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><a href="/other-visas/"><strong>Bringing family</strong>Partner, parent and visitor visas</a></li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","className":"cj","layout":{"type":"default"}} -->
+<div class="wp-block-group alignfull cj"><!-- wp:paragraph {"className":"cj-aside"} -->
+<p class="cj-aside">The animation shows one example journey. Every person’s visa path is different.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","align":"full","className":"cj cj-sec cj-emp","layout":{"type":"default"}} -->
+<section class="wp-block-group alignfull cj cj-sec cj-emp"><!-- wp:group {"className":"cj-head","layout":{"type":"default"}} -->
+<div class="wp-block-group cj-head"><!-- wp:heading -->
+<h2 class="wp-block-heading">Can’t fill the shift? Sponsor someone who can.</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>We handle the sponsorship, the nomination and the visa, whether your worker is already in Australia or still overseas.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:table {"hasFixedLayout":true,"className":"cj-roster"} -->
+<figure class="wp-block-table cj-roster"><table class="has-fixed-layout"><thead><tr><th>Example roster</th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead><tbody><tr><td>Sous chef</td><td>Dan</td><td>Dan</td><td><em>off</em></td><td>Dan</td><td>Dan</td><td>Dan</td><td><em>off</em></td></tr><tr><td>Head chef<br>No one yet</td><td colspan="7"><a href="/book-appointment/">Fill this role</a> Tell us the role and where it is. We’ll tell you which visa could fit and what it costs.</td></tr><tr><td>Kitchen hand</td><td>Mei</td><td>Mei</td><td>Mei</td><td><em>off</em></td><td>Mei</td><td>Sam</td><td>Sam</td></tr><tr><td>Floor</td><td>Asha</td><td>Asha</td><td>Joe</td><td>Joe</td><td>Asha</td><td>Joe</td><td>Asha</td></tr></tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:group {"className":"cj-two","layout":{"type":"default"}} -->
+<div class="wp-block-group cj-two"><!-- wp:group {"className":"cj-side","layout":{"type":"default"}} -->
+<div class="wp-block-group cj-side"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">They’re already in Australia</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Maybe they’re on your team now, on a student, graduate or working holiday visa. We check their visa conditions, plan the move to a sponsored visa and help avoid gaps in their work rights.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"cj-side","layout":{"type":"default"}} -->
+<div class="wp-block-group cj-side"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">They’re still overseas</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>We manage the nomination and the visa from start to finish, and keep you updated until they arrive.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:list {"className":"cj-visas"} -->
+<ul class="wp-block-list cj-visas"><!-- wp:list-item -->
+<li><a href="/482-skills-in-demand-visa/"><strong>482</strong>Skills in Demand. Up to four years.</a></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><a href="/494-regional-visa/"><strong>494</strong>Regional employers. Five years.</a></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><a href="/186-employer-nomination-scheme/"><strong>186</strong>Permanent residence through an employer.</a></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><a href="/407-training-visa/"><strong>407</strong>Structured training at work.</a></li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/employers/">Sponsor a worker</a></div>
+<!-- /wp:button -->
+
+<!-- wp:button {"className":"is-style-outline"} -->
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="tel:1300139478">Call 1300 139 478</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","align":"full","className":"cj cj-sec cj-dama","layout":{"type":"default"}} -->
+<section class="wp-block-group alignfull cj cj-sec cj-dama"><!-- wp:group {"className":"cj-lead","layout":{"type":"default"}} -->
+<div class="wp-block-group cj-lead"><!-- wp:heading -->
+<h2 class="wp-block-heading">Some regions have their own visa rules</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>They’re called DAMAs. Depending on the region and the job, a DAMA can open up more occupations and ease the usual age, English or salary rules. The employer has to be in the region, and the job has to be on its list.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/dama/">See how a DAMA works</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div>
+<!-- /wp:group -->
+
+<!-- wp:list {"className":"cj-regions"} -->
+<ul class="wp-block-list cj-regions"><!-- wp:list-item -->
+<li><strong>Orana, NSW</strong> Dubbo and central western NSW</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>Northern Territory</strong> The whole Territory</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>South Australia</strong> Adelaide and regional SA</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>Victoria</strong> Goulburn Valley and Great South Coast</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>Queensland</strong> Far North Queensland and Townsville</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list --></section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","align":"full","className":"cj cj-sec cj-skill","layout":{"type":"default"}} -->
+<section class="wp-block-group alignfull cj cj-sec cj-skill"><!-- wp:group {"className":"cj-head","layout":{"type":"default"}} -->
+<div class="wp-block-group cj-head"><!-- wp:heading -->
+<h2 class="wp-block-heading">Three skilled visas, side by side</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>None of them needs an employer to sponsor you. The difference is who nominates you, and where you live.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:table {"hasFixedLayout":true,"className":"cj-compare"} -->
+<figure class="wp-block-table cj-compare"><table class="has-fixed-layout"><thead><tr><th>Visa</th><th>189</th><th>190</th><th>491</th></tr></thead><tbody><tr><td>Who nominates you</td><td>No one</td><td>A state or territory</td><td>A state or territory, or an eligible relative sponsors you</td></tr><tr><td>Extra points</td><td>None</td><td>5 points</td><td>15 points</td></tr><tr><td>How long it lasts</td><td>Permanent</td><td>Permanent</td><td>Five years, then a path to permanent residence through the 191</td></tr></tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:group {"className":"cj-foot","layout":{"type":"default"}} -->
+<div class="wp-block-group cj-foot"><!-- wp:paragraph -->
+<p>You need at least 65 points to put in an expression of interest. Invitations usually go to people with more, so we work out your points before you spend money.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/skilled-migration-visas/">Compare skilled visas</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","align":"full","className":"cj cj-study","layout":{"type":"default"}} -->
+<section class="wp-block-group alignfull cj cj-study"><!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="/wp-content/themes/capital-edu/assets/images/graduates.jpg" alt="Graduates in gowns celebrating"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:group {"className":"cj-study-text","layout":{"type":"default"}} -->
+<div class="wp-block-group cj-study-text"><!-- wp:heading -->
+<h2 class="wp-block-heading">Start in Nepal. Keep the same team in Australia.</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Our Kathmandu and Pokhara offices help you choose a course, prepare your documents and get ready for IELTS or PTE. Once you land, our Canberra office is here for the next visa.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list {"className":"cj-links"} -->
+<ul class="wp-block-list cj-links"><!-- wp:list-item -->
+<li><a href="/study-in-australia-from-nepal/">Study from Nepal</a></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><a href="/student-visa-australia/">Student visa</a></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><a href="/485-temporary-graduate-visa/">Graduate visa</a></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><a href="/ielts-pte-classes/">IELTS and PTE</a></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><a href="/kathmandu/">Kathmandu office</a></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><a href="/pokhara/">Pokhara office</a></li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Bringing your family</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Partner visas, parent visas including the 870, visitor visas for a graduation or a new baby, and citizenship when you’re ready.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list {"className":"cj-links"} -->
+<ul class="wp-block-list cj-links"><!-- wp:list-item -->
+<li><a href="/other-visas/">Family visas and citizenship</a></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><a href="/onshore-visa-assistance/">Refusals and appeals</a></li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","align":"full","className":"cj cj-sec cj-how","layout":{"type":"default"}} -->
+<section class="wp-block-group alignfull cj cj-sec cj-how"><!-- wp:heading -->
+<h2 class="wp-block-heading">What happens after you call us</h2>
+<!-- /wp:heading -->
+
+<!-- wp:list {"ordered":true,"className":"cj-path"} -->
+<ol class="wp-block-list cj-path"><!-- wp:list-item -->
+<li><strong>We look at your case</strong>We go through your situation and tell you honestly which visas are realistic.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>You get a written plan</strong>It covers the steps, the documents, the government charges and our fee.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>We prepare and lodge</strong>You send us documents. We check them, write the application and lodge it.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>We stay on it</strong>We deal with the Department until there’s a decision, then plan your next step.</li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list --></section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","align":"full","className":"cj cj-sec cj-proof","layout":{"type":"default"}} -->
+<section class="wp-block-group alignfull cj cj-sec cj-proof"><!-- wp:group {"className":"cj-lead","layout":{"type":"default"}} -->
+<div class="wp-block-group cj-lead"><!-- wp:heading -->
+<h2 class="wp-block-heading">Recent approvals for our clients</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"cj-rating"} -->
+<p class="cj-rating"><strong>5.0</strong> from 93 Google reviews</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><a href="https://www.google.com/maps/search/?api=1&amp;query=Capital+Education+and+Migration+Gungahlin">Read them on Google</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"cj-small"} -->
+<p class="cj-small"><mark class="cedu-check">[check: confirm the Google numbers, and get each client’s permission before publishing the approvals list]</mark></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"cj-small"} -->
+<p class="cj-small">Each application is decided on its own facts, so a past approval doesn’t mean yours will be approved.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:table {"hasFixedLayout":false,"className":"cj-grants"} -->
+<figure class="wp-block-table cj-grants"><table><thead><tr><th>Approved</th><th>What for</th><th>Who</th></tr></thead><tbody><tr><td>Month year</td><td>Visa or approval</td><td>Occupation or industry</td></tr><tr><td>Month year</td><td>Visa or approval</td><td>Occupation or industry</td></tr><tr><td>Month year</td><td>Visa or approval</td><td>Occupation or industry</td></tr><tr><td>Month year</td><td>Visa or approval</td><td>Occupation or industry</td></tr><tr><td>Month year</td><td>Visa or approval</td><td>Occupation or industry</td></tr><tr><td>Month year</td><td>Visa or approval</td><td>Occupation or industry</td></tr></tbody></table></figure>
+<!-- /wp:table --></section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","align":"full","className":"cj cj-sec cj-book","layout":{"type":"default"}} -->
+<section class="wp-block-group alignfull cj cj-sec cj-book"><!-- wp:group {"className":"cj-lead","layout":{"type":"default"}} -->
+<div class="wp-block-group cj-lead"><!-- wp:heading -->
+<h2 class="wp-block-heading">Tell us where you’re up to</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Book a time in Canberra, Kathmandu, Pokhara or online. Bring your visa details and your questions.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/book-appointment/">Book a consultation</a></div>
+<!-- /wp:button -->
+
+<!-- wp:button {"className":"is-style-outline"} -->
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="tel:1300139478">Call 1300 139 478</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"cj-agent","layout":{"type":"default"}} -->
+<div class="wp-block-group cj-agent"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Nabin Paudel</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Director and Registered Migration Consultant</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>MARN 2318201<br>MIA number 42659<br>QEAC P149</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>89 Anthony Rolfe Avenue<br>Gungahlin ACT 2912<br><a href="mailto:admin@capitaledu.com.au">admin@capitaledu.com.au</a></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group -->
+]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>9002</wp:post_id>
+<wp:post_date>2026-12-23 14:20:24</wp:post_date>
+<wp:post_date_gmt>2026-12-23 03:20:24</wp:post_date_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name><![CDATA[home-new]]></wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>1</wp:menu_order>
+<wp:post_type>page</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:postmeta><wp:meta_key>rank_math_title</wp:meta_key><wp:meta_value><![CDATA[Migration Agent Canberra | Employer Sponsored & Skilled Visas]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key>rank_math_description</wp:meta_key><wp:meta_value><![CDATA[Registered migration agents in Canberra for employer sponsored, DAMA, skilled, student and family visas, with offices in Kathmandu and Pokhara.]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key>rank_math_focus_keyword</wp:meta_key><wp:meta_value><![CDATA[migration agent Canberra]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key>_wp_page_template</wp:meta_key><wp:meta_value><![CDATA[page-journey]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
 <title><![CDATA[News]]></title>
 <dc:creator><![CDATA[admin]]></dc:creator>
 <description></description>
 <content:encoded><![CDATA[]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
-<wp:post_id>9002</wp:post_id>
-<wp:post_date>2026-12-07 13:48:40</wp:post_date>
-<wp:post_date_gmt>2026-12-07 02:48:40</wp:post_date_gmt>
+<wp:post_id>9003</wp:post_id>
+<wp:post_date>2026-12-23 14:20:24</wp:post_date>
+<wp:post_date_gmt>2026-12-23 03:20:24</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name><![CDATA[news]]></wp:post_name>
 <wp:status>publish</wp:status>
 <wp:post_parent>0</wp:post_parent>
-<wp:menu_order>1</wp:menu_order>
+<wp:menu_order>2</wp:menu_order>
 <wp:post_type>page</wp:post_type>
 <wp:post_password></wp:post_password>
 <wp:is_sticky>0</wp:is_sticky>
@@ -913,15 +1277,15 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
-<wp:post_id>9003</wp:post_id>
-<wp:post_date>2026-12-07 13:48:40</wp:post_date>
-<wp:post_date_gmt>2026-12-07 02:48:40</wp:post_date_gmt>
+<wp:post_id>9004</wp:post_id>
+<wp:post_date>2026-12-23 14:20:24</wp:post_date>
+<wp:post_date_gmt>2026-12-23 03:20:24</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name><![CDATA[employers]]></wp:post_name>
 <wp:status>publish</wp:status>
 <wp:post_parent>0</wp:post_parent>
-<wp:menu_order>2</wp:menu_order>
+<wp:menu_order>3</wp:menu_order>
 <wp:post_type>page</wp:post_type>
 <wp:post_password></wp:post_password>
 <wp:is_sticky>0</wp:is_sticky>
@@ -1311,7 +1675,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Your matter is handled by agents registered with the Office of the MARA. <mark class="cedu-check">[check: add agent names and MARN numbers]</mark></p>
+<p>Your matter is handled by agents registered with the Office of the MARA. Your agent: Nabin Paudel, MARN 2318201.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
@@ -1447,15 +1811,15 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
-<wp:post_id>9004</wp:post_id>
-<wp:post_date>2026-12-07 13:48:40</wp:post_date>
-<wp:post_date_gmt>2026-12-07 02:48:40</wp:post_date_gmt>
+<wp:post_id>9005</wp:post_id>
+<wp:post_date>2026-12-23 14:20:24</wp:post_date>
+<wp:post_date_gmt>2026-12-23 03:20:24</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name><![CDATA[employer-sponsored-visas]]></wp:post_name>
 <wp:status>publish</wp:status>
 <wp:post_parent>0</wp:post_parent>
-<wp:menu_order>3</wp:menu_order>
+<wp:menu_order>4</wp:menu_order>
 <wp:post_type>page</wp:post_type>
 <wp:post_password></wp:post_password>
 <wp:is_sticky>0</wp:is_sticky>
@@ -1685,15 +2049,15 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
-<wp:post_id>9005</wp:post_id>
-<wp:post_date>2026-12-07 13:48:40</wp:post_date>
-<wp:post_date_gmt>2026-12-07 02:48:40</wp:post_date_gmt>
+<wp:post_id>9006</wp:post_id>
+<wp:post_date>2026-12-23 14:20:24</wp:post_date>
+<wp:post_date_gmt>2026-12-23 03:20:24</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name><![CDATA[482-skills-in-demand-visa]]></wp:post_name>
 <wp:status>publish</wp:status>
 <wp:post_parent>0</wp:post_parent>
-<wp:menu_order>4</wp:menu_order>
+<wp:menu_order>5</wp:menu_order>
 <wp:post_type>page</wp:post_type>
 <wp:post_password></wp:post_password>
 <wp:is_sticky>0</wp:is_sticky>
@@ -1903,15 +2267,15 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
-<wp:post_id>9006</wp:post_id>
-<wp:post_date>2026-12-07 13:48:40</wp:post_date>
-<wp:post_date_gmt>2026-12-07 02:48:40</wp:post_date_gmt>
+<wp:post_id>9007</wp:post_id>
+<wp:post_date>2026-12-23 14:20:24</wp:post_date>
+<wp:post_date_gmt>2026-12-23 03:20:24</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name><![CDATA[494-regional-visa]]></wp:post_name>
 <wp:status>publish</wp:status>
 <wp:post_parent>0</wp:post_parent>
-<wp:menu_order>5</wp:menu_order>
+<wp:menu_order>6</wp:menu_order>
 <wp:post_type>page</wp:post_type>
 <wp:post_password></wp:post_password>
 <wp:is_sticky>0</wp:is_sticky>
@@ -2131,15 +2495,15 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
-<wp:post_id>9007</wp:post_id>
-<wp:post_date>2026-12-07 13:48:40</wp:post_date>
-<wp:post_date_gmt>2026-12-07 02:48:40</wp:post_date_gmt>
+<wp:post_id>9008</wp:post_id>
+<wp:post_date>2026-12-23 14:20:24</wp:post_date>
+<wp:post_date_gmt>2026-12-23 03:20:24</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name><![CDATA[186-employer-nomination-scheme]]></wp:post_name>
 <wp:status>publish</wp:status>
 <wp:post_parent>0</wp:post_parent>
-<wp:menu_order>6</wp:menu_order>
+<wp:menu_order>7</wp:menu_order>
 <wp:post_type>page</wp:post_type>
 <wp:post_password></wp:post_password>
 <wp:is_sticky>0</wp:is_sticky>
@@ -2325,15 +2689,15 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
-<wp:post_id>9008</wp:post_id>
-<wp:post_date>2026-12-07 13:48:40</wp:post_date>
-<wp:post_date_gmt>2026-12-07 02:48:40</wp:post_date_gmt>
+<wp:post_id>9009</wp:post_id>
+<wp:post_date>2026-12-23 14:20:24</wp:post_date>
+<wp:post_date_gmt>2026-12-23 03:20:24</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name><![CDATA[407-training-visa]]></wp:post_name>
 <wp:status>publish</wp:status>
 <wp:post_parent>0</wp:post_parent>
-<wp:menu_order>7</wp:menu_order>
+<wp:menu_order>8</wp:menu_order>
 <wp:post_type>page</wp:post_type>
 <wp:post_password></wp:post_password>
 <wp:is_sticky>0</wp:is_sticky>
@@ -2639,15 +3003,15 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
-<wp:post_id>9009</wp:post_id>
-<wp:post_date>2026-12-07 13:48:40</wp:post_date>
-<wp:post_date_gmt>2026-12-07 02:48:40</wp:post_date_gmt>
+<wp:post_id>9010</wp:post_id>
+<wp:post_date>2026-12-23 14:20:24</wp:post_date>
+<wp:post_date_gmt>2026-12-23 03:20:24</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name><![CDATA[dama]]></wp:post_name>
 <wp:status>publish</wp:status>
 <wp:post_parent>0</wp:post_parent>
-<wp:menu_order>8</wp:menu_order>
+<wp:menu_order>9</wp:menu_order>
 <wp:post_type>page</wp:post_type>
 <wp:post_password></wp:post_password>
 <wp:is_sticky>0</wp:is_sticky>
@@ -2895,15 +3259,15 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
-<wp:post_id>9010</wp:post_id>
-<wp:post_date>2026-12-07 13:48:40</wp:post_date>
-<wp:post_date_gmt>2026-12-07 02:48:40</wp:post_date_gmt>
+<wp:post_id>9011</wp:post_id>
+<wp:post_date>2026-12-23 14:20:24</wp:post_date>
+<wp:post_date_gmt>2026-12-23 03:20:24</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name><![CDATA[skilled-migration-visas]]></wp:post_name>
 <wp:status>publish</wp:status>
 <wp:post_parent>0</wp:post_parent>
-<wp:menu_order>9</wp:menu_order>
+<wp:menu_order>10</wp:menu_order>
 <wp:post_type>page</wp:post_type>
 <wp:post_password></wp:post_password>
 <wp:is_sticky>0</wp:is_sticky>
@@ -3101,15 +3465,15 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
-<wp:post_id>9011</wp:post_id>
-<wp:post_date>2026-12-07 13:48:40</wp:post_date>
-<wp:post_date_gmt>2026-12-07 02:48:40</wp:post_date_gmt>
+<wp:post_id>9012</wp:post_id>
+<wp:post_date>2026-12-23 14:20:24</wp:post_date>
+<wp:post_date_gmt>2026-12-23 03:20:24</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name><![CDATA[190-skilled-nominated-visa]]></wp:post_name>
 <wp:status>publish</wp:status>
 <wp:post_parent>0</wp:post_parent>
-<wp:menu_order>10</wp:menu_order>
+<wp:menu_order>11</wp:menu_order>
 <wp:post_type>page</wp:post_type>
 <wp:post_password></wp:post_password>
 <wp:is_sticky>0</wp:is_sticky>
@@ -3323,15 +3687,15 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
-<wp:post_id>9012</wp:post_id>
-<wp:post_date>2026-12-07 13:48:40</wp:post_date>
-<wp:post_date_gmt>2026-12-07 02:48:40</wp:post_date_gmt>
+<wp:post_id>9013</wp:post_id>
+<wp:post_date>2026-12-23 14:20:24</wp:post_date>
+<wp:post_date_gmt>2026-12-23 03:20:24</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name><![CDATA[491-skilled-work-regional-visa]]></wp:post_name>
 <wp:status>publish</wp:status>
 <wp:post_parent>0</wp:post_parent>
-<wp:menu_order>11</wp:menu_order>
+<wp:menu_order>12</wp:menu_order>
 <wp:post_type>page</wp:post_type>
 <wp:post_password></wp:post_password>
 <wp:is_sticky>0</wp:is_sticky>
@@ -3657,7 +4021,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Your visa is handled by agents registered with the Office of the MARA. <mark class="cedu-check">[check: add agent names and MARN numbers]</mark></p>
+<p>Your visa is handled by agents registered with the Office of the MARA. Your agent: Nabin Paudel, MARN 2318201.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
@@ -3793,15 +4157,15 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
-<wp:post_id>9013</wp:post_id>
-<wp:post_date>2026-12-07 13:48:40</wp:post_date>
-<wp:post_date_gmt>2026-12-07 02:48:40</wp:post_date_gmt>
+<wp:post_id>9014</wp:post_id>
+<wp:post_date>2026-12-23 14:20:24</wp:post_date>
+<wp:post_date_gmt>2026-12-23 03:20:24</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name><![CDATA[student-visa-australia]]></wp:post_name>
 <wp:status>publish</wp:status>
 <wp:post_parent>0</wp:post_parent>
-<wp:menu_order>12</wp:menu_order>
+<wp:menu_order>13</wp:menu_order>
 <wp:post_type>page</wp:post_type>
 <wp:post_password></wp:post_password>
 <wp:is_sticky>0</wp:is_sticky>
@@ -3836,7 +4200,7 @@
 <!-- /wp:button -->
 
 <!-- wp:button {"className":"is-style-outline"} -->
-<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="tel:+97714012559">Kathmandu +977-01-4012559</a></div>
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="mailto:kathmandu@capitaledu.com.au">Email Kathmandu</a></div>
 <!-- /wp:button -->
 
 <!-- wp:button {"className":"is-style-outline"} -->
@@ -4229,7 +4593,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p><mark class="cedu-check">[check: street address]</mark><br>Phone: +977-01-4012559<br>Email: kathmandu@capitaledu.com.au<br>Hours: <mark class="cedu-check">[check]</mark><br><a href="/kathmandu/">Kathmandu office page</a></p>
+<p><mark class="cedu-check">[check: street address]</mark><br>Email: kathmandu@capitaledu.com.au<br>Hours: <mark class="cedu-check">[check]</mark><br><a href="/kathmandu/">Kathmandu office page</a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
@@ -4249,7 +4613,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p><mark class="cedu-check">[check: street address]</mark><br>Phone: 1300 139 478<br>Email: admin@capitaledu.com.au</p>
+<p>89 Anthony Rolfe Avenue, Gungahlin ACT 2912<br>Phone: 1300 139 478<br>Email: admin@capitaledu.com.au</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>
@@ -4339,7 +4703,7 @@
 <!-- /wp:button -->
 
 <!-- wp:button {"className":"is-style-outline"} -->
-<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="tel:+97714012559">Kathmandu +977-01-4012559</a></div>
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="mailto:kathmandu@capitaledu.com.au">Email Kathmandu</a></div>
 <!-- /wp:button -->
 
 <!-- wp:button {"className":"is-style-outline"} -->
@@ -4361,15 +4725,15 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
-<wp:post_id>9014</wp:post_id>
-<wp:post_date>2026-12-07 13:48:40</wp:post_date>
-<wp:post_date_gmt>2026-12-07 02:48:40</wp:post_date_gmt>
+<wp:post_id>9015</wp:post_id>
+<wp:post_date>2026-12-23 14:20:24</wp:post_date>
+<wp:post_date_gmt>2026-12-23 03:20:24</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name><![CDATA[study-in-australia-from-nepal]]></wp:post_name>
 <wp:status>publish</wp:status>
 <wp:post_parent>0</wp:post_parent>
-<wp:menu_order>13</wp:menu_order>
+<wp:menu_order>14</wp:menu_order>
 <wp:post_type>page</wp:post_type>
 <wp:post_password></wp:post_password>
 <wp:is_sticky>0</wp:is_sticky>
@@ -4585,15 +4949,15 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
-<wp:post_id>9015</wp:post_id>
-<wp:post_date>2026-12-07 13:48:40</wp:post_date>
-<wp:post_date_gmt>2026-12-07 02:48:40</wp:post_date_gmt>
+<wp:post_id>9016</wp:post_id>
+<wp:post_date>2026-12-23 14:20:24</wp:post_date>
+<wp:post_date_gmt>2026-12-23 03:20:24</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name><![CDATA[485-temporary-graduate-visa]]></wp:post_name>
 <wp:status>publish</wp:status>
 <wp:post_parent>0</wp:post_parent>
-<wp:menu_order>14</wp:menu_order>
+<wp:menu_order>15</wp:menu_order>
 <wp:post_type>page</wp:post_type>
 <wp:post_password></wp:post_password>
 <wp:is_sticky>0</wp:is_sticky>
@@ -4979,7 +5343,7 @@
 <!-- /wp:button -->
 
 <!-- wp:button {"className":"is-style-outline"} -->
-<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="tel:+97714012559">Kathmandu +977-01-4012559</a></div>
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="mailto:kathmandu@capitaledu.com.au">Email Kathmandu</a></div>
 <!-- /wp:button -->
 
 <!-- wp:button {"className":"is-style-outline"} -->
@@ -5001,15 +5365,15 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
-<wp:post_id>9016</wp:post_id>
-<wp:post_date>2026-12-07 13:48:40</wp:post_date>
-<wp:post_date_gmt>2026-12-07 02:48:40</wp:post_date_gmt>
+<wp:post_id>9017</wp:post_id>
+<wp:post_date>2026-12-23 14:20:24</wp:post_date>
+<wp:post_date_gmt>2026-12-23 03:20:24</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name><![CDATA[ielts-pte-classes]]></wp:post_name>
 <wp:status>publish</wp:status>
 <wp:post_parent>0</wp:post_parent>
-<wp:menu_order>15</wp:menu_order>
+<wp:menu_order>16</wp:menu_order>
 <wp:post_type>page</wp:post_type>
 <wp:post_password></wp:post_password>
 <wp:is_sticky>0</wp:is_sticky>
@@ -5227,15 +5591,15 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
-<wp:post_id>9017</wp:post_id>
-<wp:post_date>2026-12-07 13:48:40</wp:post_date>
-<wp:post_date_gmt>2026-12-07 02:48:40</wp:post_date_gmt>
+<wp:post_id>9018</wp:post_id>
+<wp:post_date>2026-12-23 14:20:24</wp:post_date>
+<wp:post_date_gmt>2026-12-23 03:20:24</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name><![CDATA[overseas-student-health-cover]]></wp:post_name>
 <wp:status>publish</wp:status>
 <wp:post_parent>0</wp:post_parent>
-<wp:menu_order>16</wp:menu_order>
+<wp:menu_order>17</wp:menu_order>
 <wp:post_type>page</wp:post_type>
 <wp:post_password></wp:post_password>
 <wp:is_sticky>0</wp:is_sticky>
@@ -5535,7 +5899,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Your matter is handled by agents registered with the Office of the MARA. <mark class="cedu-check">[check: add agent names and MARN numbers]</mark></p>
+<p>Your matter is handled by agents registered with the Office of the MARA. Your agent: Nabin Paudel, MARN 2318201.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
@@ -5671,15 +6035,15 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
-<wp:post_id>9018</wp:post_id>
-<wp:post_date>2026-12-07 13:48:40</wp:post_date>
-<wp:post_date_gmt>2026-12-07 02:48:40</wp:post_date_gmt>
+<wp:post_id>9019</wp:post_id>
+<wp:post_date>2026-12-23 14:20:24</wp:post_date>
+<wp:post_date_gmt>2026-12-23 03:20:24</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name><![CDATA[onshore-visa-assistance]]></wp:post_name>
 <wp:status>publish</wp:status>
 <wp:post_parent>0</wp:post_parent>
-<wp:menu_order>17</wp:menu_order>
+<wp:menu_order>18</wp:menu_order>
 <wp:post_type>page</wp:post_type>
 <wp:post_password></wp:post_password>
 <wp:is_sticky>0</wp:is_sticky>
@@ -5935,15 +6299,15 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
-<wp:post_id>9019</wp:post_id>
-<wp:post_date>2026-12-07 13:48:40</wp:post_date>
-<wp:post_date_gmt>2026-12-07 02:48:40</wp:post_date_gmt>
+<wp:post_id>9020</wp:post_id>
+<wp:post_date>2026-12-23 14:20:24</wp:post_date>
+<wp:post_date_gmt>2026-12-23 03:20:24</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name><![CDATA[other-visas]]></wp:post_name>
 <wp:status>publish</wp:status>
 <wp:post_parent>0</wp:post_parent>
-<wp:menu_order>18</wp:menu_order>
+<wp:menu_order>19</wp:menu_order>
 <wp:post_type>page</wp:post_type>
 <wp:post_password></wp:post_password>
 <wp:is_sticky>0</wp:is_sticky>
@@ -6239,15 +6603,15 @@
 <!-- /wp:group --></div>
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
-<wp:post_id>9020</wp:post_id>
-<wp:post_date>2026-12-07 13:48:40</wp:post_date>
-<wp:post_date_gmt>2026-12-07 02:48:40</wp:post_date_gmt>
+<wp:post_id>9021</wp:post_id>
+<wp:post_date>2026-12-23 14:20:24</wp:post_date>
+<wp:post_date_gmt>2026-12-23 03:20:24</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name><![CDATA[services]]></wp:post_name>
 <wp:status>publish</wp:status>
 <wp:post_parent>0</wp:post_parent>
-<wp:menu_order>19</wp:menu_order>
+<wp:menu_order>20</wp:menu_order>
 <wp:post_type>page</wp:post_type>
 <wp:post_password></wp:post_password>
 <wp:is_sticky>0</wp:is_sticky>
@@ -6346,35 +6710,21 @@
 <!-- /wp:group -->
 
 <!-- wp:group {"align":"full","className":"cedu-section","style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}}},"layout":{"type":"constrained","contentSize":"820px","wideSize":"1100px"}} -->
-<div class="wp-block-group alignfull cedu-section" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:heading {"textAlign":"center"} -->
-<h2 class="wp-block-heading has-text-align-center">Our registered migration agents</h2>
+<div class="wp-block-group alignfull cedu-section" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:heading -->
+<h2 class="wp-block-heading">Our registered migration agents</h2>
 <!-- /wp:heading -->
 
-<!-- wp:paragraph {"align":"center","className":"cedu-intro"} -->
-<p class="has-text-align-center cedu-intro"><mark class="cedu-check">[check: add a photo, full name, MARN and a short bio for each registered migration agent. You can check registration details on the Office of the MARA register.]</mark></p>
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Nabin Paudel</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Director and Registered Migration Consultant<br>MARN 2318201 · MIA number 42659 · QEAC P149</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:group {"align":"wide","className":"cedu-grid","style":{"spacing":{"margin":{"top":"var:preset|spacing|40"},"blockGap":"1.5rem"}},"layout":{"type":"grid","columnCount":2,"minimumColumnWidth":"20rem"}} -->
-<div class="wp-block-group alignwide cedu-grid" style="margin-top:var(--wp--preset--spacing--40)"><!-- wp:group {"className":"is-style-card cedu-ico-people","layout":{"type":"default"}} -->
-<div class="wp-block-group is-style-card cedu-ico-people"><!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading"><mark class="cedu-check">[Agent name]</mark></h3>
-<!-- /wp:heading -->
-
 <!-- wp:paragraph -->
-<p>Registered Migration Agent, MARN <mark class="cedu-check">[check: number]</mark><br><mark class="cedu-check">[Short bio: experience, visa areas, languages]</mark></p>
+<p><mark class="cedu-check">[check: add a photo and a short bio, and any other registered migration agents on the team]</mark></p>
 <!-- /wp:paragraph --></div>
-<!-- /wp:group -->
-
-<!-- wp:group {"className":"is-style-card cedu-ico-people","layout":{"type":"default"}} -->
-<div class="wp-block-group is-style-card cedu-ico-people"><!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading"><mark class="cedu-check">[Agent name]</mark></h3>
-<!-- /wp:heading -->
-
-<!-- wp:paragraph -->
-<p>Registered Migration Agent, MARN <mark class="cedu-check">[check: number]</mark><br><mark class="cedu-check">[Short bio]</mark></p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:group --></div>
-<!-- /wp:group --></div>
 <!-- /wp:group -->
 
 <!-- wp:group {"align":"full","className":"cedu-section is-alt","style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}}},"layout":{"type":"constrained","contentSize":"820px","wideSize":"1100px"}} -->
@@ -6463,7 +6813,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Every registered migration agent must follow the Code of Conduct for registered migration agents. We give written agreements, explain our fees upfront and keep your information confidential. <mark class="cedu-check">[check: add any memberships, e.g. MIA, or partner institutions you want to list]</mark></p>
+<p>Every registered migration agent must follow the Code of Conduct for registered migration agents. We give written agreements, explain our fees upfront and keep your information confidential. <mark class="cedu-check">[check: add any partner institutions you want to list]</mark></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
@@ -6497,15 +6847,15 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
-<wp:post_id>9021</wp:post_id>
-<wp:post_date>2026-12-07 13:48:40</wp:post_date>
-<wp:post_date_gmt>2026-12-07 02:48:40</wp:post_date_gmt>
+<wp:post_id>9022</wp:post_id>
+<wp:post_date>2026-12-23 14:20:24</wp:post_date>
+<wp:post_date_gmt>2026-12-23 03:20:24</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name><![CDATA[about]]></wp:post_name>
 <wp:status>publish</wp:status>
 <wp:post_parent>0</wp:post_parent>
-<wp:menu_order>20</wp:menu_order>
+<wp:menu_order>21</wp:menu_order>
 <wp:post_type>page</wp:post_type>
 <wp:post_password></wp:post_password>
 <wp:is_sticky>0</wp:is_sticky>
@@ -6553,7 +6903,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p><mark class="cedu-check">[check: street address, suburb, ACT, postcode]</mark><br>Phone: <a href="tel:1300139478">1300 139 478</a><br>Email: <a href="mailto:admin@capitaledu.com.au">admin@capitaledu.com.au</a><br>Hours: <mark class="cedu-check">[check: e.g. Monday to Friday, 9 am to 5 pm]</mark></p>
+<p>89 Anthony Rolfe Avenue, Gungahlin ACT 2912<br>Phone: <a href="tel:1300139478">1300 139 478</a><br>Email: <a href="mailto:admin@capitaledu.com.au">admin@capitaledu.com.au</a><br>Hours: <mark class="cedu-check">[check: e.g. Monday to Friday, 9 am to 5 pm]</mark></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
@@ -6563,7 +6913,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p><mark class="cedu-check">[check: street address]</mark><br>Phone: <a href="tel:+97714012559">+977-01-4012559</a><br>Email: <a href="mailto:kathmandu@capitaledu.com.au">kathmandu@capitaledu.com.au</a><br><a href="/kathmandu/">Kathmandu office page</a></p>
+<p><mark class="cedu-check">[check: street address]</mark><br>Email: <a href="mailto:kathmandu@capitaledu.com.au">kathmandu@capitaledu.com.au</a><br><a href="/kathmandu/">Kathmandu office page</a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
@@ -6609,7 +6959,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p><mark class="cedu-check">[check: add links to your Facebook, Instagram, LinkedIn and TikTok pages]</mark></p>
+<p><a href="https://www.facebook.com/capitaleducation">Facebook</a> <mark class="cedu-check">[check: add Instagram, LinkedIn or TikTok if you use them]</mark></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
@@ -6639,15 +6989,15 @@
 <!-- /wp:group --></div>
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
-<wp:post_id>9022</wp:post_id>
-<wp:post_date>2026-12-07 13:48:40</wp:post_date>
-<wp:post_date_gmt>2026-12-07 02:48:40</wp:post_date_gmt>
+<wp:post_id>9023</wp:post_id>
+<wp:post_date>2026-12-23 14:20:24</wp:post_date>
+<wp:post_date_gmt>2026-12-23 03:20:24</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name><![CDATA[contact]]></wp:post_name>
 <wp:status>publish</wp:status>
 <wp:post_parent>0</wp:post_parent>
-<wp:menu_order>21</wp:menu_order>
+<wp:menu_order>22</wp:menu_order>
 <wp:post_type>page</wp:post_type>
 <wp:post_password></wp:post_password>
 <wp:is_sticky>0</wp:is_sticky>
@@ -6843,15 +7193,15 @@
 <!-- /wp:group --></div>
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
-<wp:post_id>9023</wp:post_id>
-<wp:post_date>2026-12-07 13:48:40</wp:post_date>
-<wp:post_date_gmt>2026-12-07 02:48:40</wp:post_date_gmt>
+<wp:post_id>9024</wp:post_id>
+<wp:post_date>2026-12-23 14:20:24</wp:post_date>
+<wp:post_date_gmt>2026-12-23 03:20:24</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name><![CDATA[book-appointment]]></wp:post_name>
 <wp:status>publish</wp:status>
 <wp:post_parent>0</wp:post_parent>
-<wp:menu_order>22</wp:menu_order>
+<wp:menu_order>23</wp:menu_order>
 <wp:post_type>page</wp:post_type>
 <wp:post_password></wp:post_password>
 <wp:is_sticky>0</wp:is_sticky>
@@ -6882,7 +7232,7 @@
 <!-- /wp:button -->
 
 <!-- wp:button {"className":"is-style-outline"} -->
-<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="tel:+97714012559">Call +977-01-4012559</a></div>
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="mailto:kathmandu@capitaledu.com.au">Email us</a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:group -->
@@ -6893,11 +7243,11 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p><strong>Capital Education and Migration – Kathmandu</strong><br><mark class="cedu-check">[check: full street address, e.g. building name, floor, street, area]</mark><br>Kathmandu, Nepal</p>
+<p><strong>Capital Education and Migration – Kathmandu</strong><br><mark class="cedu-check">[check: full street address, e.g. building name, floor, street, area]</mark><br>Basundhara, Kathmandu, Nepal</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p><strong>Phone:</strong> +977-01-4012559<br><strong>Email:</strong> kathmandu@capitaledu.com.au<br><strong>Opening hours:</strong> <mark class="cedu-check">[check: e.g. Sunday to Friday, 10 am to 5 pm]</mark></p>
+<p><strong>Email:</strong> kathmandu@capitaledu.com.au<br><strong>Opening hours:</strong> <mark class="cedu-check">[check: e.g. Sunday to Friday, 10 am to 5 pm]</mark></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
@@ -7011,7 +7361,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Your visa is prepared by agents registered with the Office of the MARA in Australia, not only by counsellors. <mark class="cedu-check">[check: add agent names and MARN numbers]</mark></p>
+<p>Your visa is prepared by agents registered with the Office of the MARA in Australia, not only by counsellors. Registered agent: Nabin Paudel, MARN 2318201.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
@@ -7161,10 +7511,6 @@
 <!-- /wp:button -->
 
 <!-- wp:button {"className":"is-style-outline"} -->
-<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="tel:+97714012559">Call +977-01-4012559</a></div>
-<!-- /wp:button -->
-
-<!-- wp:button {"className":"is-style-outline"} -->
 <div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="mailto:kathmandu@capitaledu.com.au">Email us</a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
@@ -7175,20 +7521,20 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
-<wp:post_id>9024</wp:post_id>
-<wp:post_date>2026-12-07 13:48:40</wp:post_date>
-<wp:post_date_gmt>2026-12-07 02:48:40</wp:post_date_gmt>
+<wp:post_id>9025</wp:post_id>
+<wp:post_date>2026-12-23 14:20:24</wp:post_date>
+<wp:post_date_gmt>2026-12-23 03:20:24</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name><![CDATA[kathmandu]]></wp:post_name>
 <wp:status>publish</wp:status>
 <wp:post_parent>0</wp:post_parent>
-<wp:menu_order>23</wp:menu_order>
+<wp:menu_order>24</wp:menu_order>
 <wp:post_type>page</wp:post_type>
 <wp:post_password></wp:post_password>
 <wp:is_sticky>0</wp:is_sticky>
 <wp:postmeta><wp:meta_key>rank_math_title</wp:meta_key><wp:meta_value><![CDATA[Education Consultancy in Kathmandu | Capital Education]]></wp:meta_value></wp:postmeta>
-<wp:postmeta><wp:meta_key>rank_math_description</wp:meta_key><wp:meta_value><![CDATA[Visit Capital Education and Migration in Kathmandu for study in Australia counselling, student visa help and IELTS/PTE classes. Call +977-01-4012559.]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key>rank_math_description</wp:meta_key><wp:meta_value><![CDATA[Visit Capital Education and Migration in Kathmandu for study in Australia counselling, student visa help and IELTS/PTE classes. Email kathmandu@capitaledu.com.au.]]></wp:meta_value></wp:postmeta>
 <wp:postmeta><wp:meta_key>rank_math_focus_keyword</wp:meta_key><wp:meta_value><![CDATA[education consultancy in Kathmandu]]></wp:meta_value></wp:postmeta>
 </item>
 <item>
@@ -7353,7 +7699,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Your application is prepared by migration agents registered with the Office of the MARA in Australia. <mark class="cedu-check">[check: add agent names and MARN numbers]</mark></p>
+<p>Your application is prepared by migration agents registered with the Office of the MARA in Australia. Registered agent: Nabin Paudel, MARN 2318201.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
@@ -7507,15 +7853,15 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
-<wp:post_id>9025</wp:post_id>
-<wp:post_date>2026-12-07 13:48:40</wp:post_date>
-<wp:post_date_gmt>2026-12-07 02:48:40</wp:post_date_gmt>
+<wp:post_id>9026</wp:post_id>
+<wp:post_date>2026-12-23 14:20:24</wp:post_date>
+<wp:post_date_gmt>2026-12-23 03:20:24</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name><![CDATA[pokhara]]></wp:post_name>
 <wp:status>publish</wp:status>
 <wp:post_parent>0</wp:post_parent>
-<wp:menu_order>24</wp:menu_order>
+<wp:menu_order>25</wp:menu_order>
 <wp:post_type>page</wp:post_type>
 <wp:post_password></wp:post_password>
 <wp:is_sticky>0</wp:is_sticky>
