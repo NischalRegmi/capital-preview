@@ -5,7 +5,7 @@
 <wp:wxr_version>1.2</wp:wxr_version><wp:base_site_url>https://capitaledu.com.au</wp:base_site_url><wp:base_blog_url>https://capitaledu.com.au</wp:base_blog_url>
 <wp:author><wp:author_id>1</wp:author_id><wp:author_login><![CDATA[admin]]></wp:author_login><wp:author_email><![CDATA[]]></wp:author_email><wp:author_display_name><![CDATA[Capital Education]]></wp:author_display_name><wp:author_first_name><![CDATA[]]></wp:author_first_name><wp:author_last_name><![CDATA[]]></wp:author_last_name></wp:author>
 <item>
-<title><![CDATA[Home]]></title>
+<title><![CDATA[Home (earlier design)]]></title>
 <dc:creator><![CDATA[admin]]></dc:creator>
 <description></description>
 <content:encoded><![CDATA[<!-- wp:group {"align":"full","className":"cedu-home-hero","layout":{"type":"constrained","contentSize":"1200px"}} -->
@@ -524,11 +524,11 @@
 ]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>9001</wp:post_id>
-<wp:post_date>2026-12-24 12:11:48</wp:post_date>
-<wp:post_date_gmt>2026-12-24 01:11:48</wp:post_date_gmt>
+<wp:post_date>2026-12-26 12:31:54</wp:post_date>
+<wp:post_date_gmt>2026-12-26 01:31:54</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
-<wp:post_name><![CDATA[home]]></wp:post_name>
+<wp:post_name><![CDATA[home-old]]></wp:post_name>
 <wp:status>publish</wp:status>
 <wp:post_parent>0</wp:post_parent>
 <wp:menu_order>0</wp:menu_order>
@@ -540,7 +540,7 @@
 <wp:postmeta><wp:meta_key>rank_math_focus_keyword</wp:meta_key><wp:meta_value><![CDATA[migration agent Canberra]]></wp:meta_value></wp:postmeta>
 </item>
 <item>
-<title><![CDATA[Home (new design)]]></title>
+<title><![CDATA[Home]]></title>
 <dc:creator><![CDATA[admin]]></dc:creator>
 <description></description>
 <content:encoded><![CDATA[<!-- wp:group {"align":"full","className":"cj cj-hero","layout":{"type":"default"}} -->
@@ -887,11 +887,11 @@
 ]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>9002</wp:post_id>
-<wp:post_date>2026-12-24 12:11:48</wp:post_date>
-<wp:post_date_gmt>2026-12-24 01:11:48</wp:post_date_gmt>
+<wp:post_date>2026-12-26 12:31:54</wp:post_date>
+<wp:post_date_gmt>2026-12-26 01:31:54</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
-<wp:post_name><![CDATA[home-new]]></wp:post_name>
+<wp:post_name><![CDATA[home]]></wp:post_name>
 <wp:status>publish</wp:status>
 <wp:post_parent>0</wp:post_parent>
 <wp:menu_order>1</wp:menu_order>
@@ -910,8 +910,8 @@
 <content:encoded><![CDATA[]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>9003</wp:post_id>
-<wp:post_date>2026-12-24 12:11:48</wp:post_date>
-<wp:post_date_gmt>2026-12-24 01:11:48</wp:post_date_gmt>
+<wp:post_date>2026-12-26 12:31:54</wp:post_date>
+<wp:post_date_gmt>2026-12-26 01:31:54</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name><![CDATA[news]]></wp:post_name>
@@ -926,7 +926,7 @@
 <wp:postmeta><wp:meta_key>rank_math_focus_keyword</wp:meta_key><wp:meta_value><![CDATA[Australian visa news]]></wp:meta_value></wp:postmeta>
 </item>
 <item>
-<title><![CDATA[Sponsor Skilled Workers]]></title>
+<title><![CDATA[Sponsor Skilled Workers (earlier design)]]></title>
 <dc:creator><![CDATA[admin]]></dc:creator>
 <description></description>
 <content:encoded><![CDATA[<!-- wp:group {"align":"full","className":"cedu-page-hero","style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}}},"layout":{"type":"constrained","contentSize":"880px"}} -->
@@ -1278,11 +1278,11 @@
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>9004</wp:post_id>
-<wp:post_date>2026-12-24 12:11:48</wp:post_date>
-<wp:post_date_gmt>2026-12-24 01:11:48</wp:post_date_gmt>
+<wp:post_date>2026-12-26 12:31:54</wp:post_date>
+<wp:post_date_gmt>2026-12-26 01:31:54</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
-<wp:post_name><![CDATA[employers]]></wp:post_name>
+<wp:post_name><![CDATA[employers-old]]></wp:post_name>
 <wp:status>publish</wp:status>
 <wp:post_parent>0</wp:post_parent>
 <wp:menu_order>3</wp:menu_order>
@@ -1812,8 +1812,8 @@
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>9005</wp:post_id>
-<wp:post_date>2026-12-24 12:11:48</wp:post_date>
-<wp:post_date_gmt>2026-12-24 01:11:48</wp:post_date_gmt>
+<wp:post_date>2026-12-26 12:31:54</wp:post_date>
+<wp:post_date_gmt>2026-12-26 01:31:54</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name><![CDATA[employer-sponsored-visas]]></wp:post_name>
@@ -1828,7 +1828,7 @@
 <wp:postmeta><wp:meta_key>rank_math_focus_keyword</wp:meta_key><wp:meta_value><![CDATA[employer sponsored visa]]></wp:meta_value></wp:postmeta>
 </item>
 <item>
-<title><![CDATA[482 Skills in Demand Visa]]></title>
+<title><![CDATA[482 Skills in Demand Visa (earlier design)]]></title>
 <dc:creator><![CDATA[admin]]></dc:creator>
 <description></description>
 <content:encoded><![CDATA[<!-- wp:group {"align":"full","className":"cedu-page-hero","style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}}},"layout":{"type":"constrained","contentSize":"880px"}} -->
@@ -2050,11 +2050,11 @@
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>9006</wp:post_id>
-<wp:post_date>2026-12-24 12:11:48</wp:post_date>
-<wp:post_date_gmt>2026-12-24 01:11:48</wp:post_date_gmt>
+<wp:post_date>2026-12-26 12:31:54</wp:post_date>
+<wp:post_date_gmt>2026-12-26 01:31:54</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
-<wp:post_name><![CDATA[482-skills-in-demand-visa]]></wp:post_name>
+<wp:post_name><![CDATA[482-skills-in-demand-visa-old]]></wp:post_name>
 <wp:status>publish</wp:status>
 <wp:post_parent>0</wp:post_parent>
 <wp:menu_order>5</wp:menu_order>
@@ -2066,7 +2066,7 @@
 <wp:postmeta><wp:meta_key>rank_math_focus_keyword</wp:meta_key><wp:meta_value><![CDATA[482 visa]]></wp:meta_value></wp:postmeta>
 </item>
 <item>
-<title><![CDATA[494 Regional Visa]]></title>
+<title><![CDATA[494 Regional Visa (earlier design)]]></title>
 <dc:creator><![CDATA[admin]]></dc:creator>
 <description></description>
 <content:encoded><![CDATA[<!-- wp:group {"align":"full","className":"cedu-page-hero","style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}}},"layout":{"type":"constrained","contentSize":"880px"}} -->
@@ -2268,11 +2268,11 @@
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>9007</wp:post_id>
-<wp:post_date>2026-12-24 12:11:48</wp:post_date>
-<wp:post_date_gmt>2026-12-24 01:11:48</wp:post_date_gmt>
+<wp:post_date>2026-12-26 12:31:54</wp:post_date>
+<wp:post_date_gmt>2026-12-26 01:31:54</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
-<wp:post_name><![CDATA[494-regional-visa]]></wp:post_name>
+<wp:post_name><![CDATA[494-regional-visa-old]]></wp:post_name>
 <wp:status>publish</wp:status>
 <wp:post_parent>0</wp:post_parent>
 <wp:menu_order>6</wp:menu_order>
@@ -2284,7 +2284,7 @@
 <wp:postmeta><wp:meta_key>rank_math_focus_keyword</wp:meta_key><wp:meta_value><![CDATA[494 visa]]></wp:meta_value></wp:postmeta>
 </item>
 <item>
-<title><![CDATA[186 Employer Nomination Scheme]]></title>
+<title><![CDATA[186 Employer Nomination Scheme (earlier design)]]></title>
 <dc:creator><![CDATA[admin]]></dc:creator>
 <description></description>
 <content:encoded><![CDATA[<!-- wp:group {"align":"full","className":"cedu-page-hero","style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}}},"layout":{"type":"constrained","contentSize":"880px"}} -->
@@ -2496,11 +2496,11 @@
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>9008</wp:post_id>
-<wp:post_date>2026-12-24 12:11:48</wp:post_date>
-<wp:post_date_gmt>2026-12-24 01:11:48</wp:post_date_gmt>
+<wp:post_date>2026-12-26 12:31:54</wp:post_date>
+<wp:post_date_gmt>2026-12-26 01:31:54</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
-<wp:post_name><![CDATA[186-employer-nomination-scheme]]></wp:post_name>
+<wp:post_name><![CDATA[186-employer-nomination-scheme-old]]></wp:post_name>
 <wp:status>publish</wp:status>
 <wp:post_parent>0</wp:post_parent>
 <wp:menu_order>7</wp:menu_order>
@@ -2512,7 +2512,7 @@
 <wp:postmeta><wp:meta_key>rank_math_focus_keyword</wp:meta_key><wp:meta_value><![CDATA[186 visa]]></wp:meta_value></wp:postmeta>
 </item>
 <item>
-<title><![CDATA[407 Training Visa]]></title>
+<title><![CDATA[407 Training Visa (earlier design)]]></title>
 <dc:creator><![CDATA[admin]]></dc:creator>
 <description></description>
 <content:encoded><![CDATA[<!-- wp:group {"align":"full","className":"cedu-page-hero","style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}}},"layout":{"type":"constrained","contentSize":"880px"}} -->
@@ -2690,11 +2690,11 @@
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>9009</wp:post_id>
-<wp:post_date>2026-12-24 12:11:48</wp:post_date>
-<wp:post_date_gmt>2026-12-24 01:11:48</wp:post_date_gmt>
+<wp:post_date>2026-12-26 12:31:54</wp:post_date>
+<wp:post_date_gmt>2026-12-26 01:31:54</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
-<wp:post_name><![CDATA[407-training-visa]]></wp:post_name>
+<wp:post_name><![CDATA[407-training-visa-old]]></wp:post_name>
 <wp:status>publish</wp:status>
 <wp:post_parent>0</wp:post_parent>
 <wp:menu_order>8</wp:menu_order>
@@ -2706,7 +2706,7 @@
 <wp:postmeta><wp:meta_key>rank_math_focus_keyword</wp:meta_key><wp:meta_value><![CDATA[407 training visa]]></wp:meta_value></wp:postmeta>
 </item>
 <item>
-<title><![CDATA[DAMA]]></title>
+<title><![CDATA[DAMA (earlier design)]]></title>
 <dc:creator><![CDATA[admin]]></dc:creator>
 <description></description>
 <content:encoded><![CDATA[<!-- wp:group {"align":"full","className":"cedu-page-hero","style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}}},"layout":{"type":"constrained","contentSize":"880px"}} -->
@@ -3004,11 +3004,11 @@
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>9010</wp:post_id>
-<wp:post_date>2026-12-24 12:11:48</wp:post_date>
-<wp:post_date_gmt>2026-12-24 01:11:48</wp:post_date_gmt>
+<wp:post_date>2026-12-26 12:31:54</wp:post_date>
+<wp:post_date_gmt>2026-12-26 01:31:54</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
-<wp:post_name><![CDATA[dama]]></wp:post_name>
+<wp:post_name><![CDATA[dama-old]]></wp:post_name>
 <wp:status>publish</wp:status>
 <wp:post_parent>0</wp:post_parent>
 <wp:menu_order>9</wp:menu_order>
@@ -3260,8 +3260,8 @@
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>9011</wp:post_id>
-<wp:post_date>2026-12-24 12:11:48</wp:post_date>
-<wp:post_date_gmt>2026-12-24 01:11:48</wp:post_date_gmt>
+<wp:post_date>2026-12-26 12:31:54</wp:post_date>
+<wp:post_date_gmt>2026-12-26 01:31:54</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name><![CDATA[skilled-migration-visas]]></wp:post_name>
@@ -3466,8 +3466,8 @@
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>9012</wp:post_id>
-<wp:post_date>2026-12-24 12:11:48</wp:post_date>
-<wp:post_date_gmt>2026-12-24 01:11:48</wp:post_date_gmt>
+<wp:post_date>2026-12-26 12:31:54</wp:post_date>
+<wp:post_date_gmt>2026-12-26 01:31:54</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name><![CDATA[190-skilled-nominated-visa]]></wp:post_name>
@@ -3688,8 +3688,8 @@
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>9013</wp:post_id>
-<wp:post_date>2026-12-24 12:11:48</wp:post_date>
-<wp:post_date_gmt>2026-12-24 01:11:48</wp:post_date_gmt>
+<wp:post_date>2026-12-26 12:31:54</wp:post_date>
+<wp:post_date_gmt>2026-12-26 01:31:54</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name><![CDATA[491-skilled-work-regional-visa]]></wp:post_name>
@@ -3704,7 +3704,7 @@
 <wp:postmeta><wp:meta_key>rank_math_focus_keyword</wp:meta_key><wp:meta_value><![CDATA[491 visa]]></wp:meta_value></wp:postmeta>
 </item>
 <item>
-<title><![CDATA[Student Visa (Subclass 500)]]></title>
+<title><![CDATA[Student Visa (Subclass 500) (earlier design)]]></title>
 <dc:creator><![CDATA[admin]]></dc:creator>
 <description></description>
 <content:encoded><![CDATA[<!-- wp:group {"align":"full","className":"cedu-page-hero","style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}}},"layout":{"type":"constrained","contentSize":"880px"}} -->
@@ -4244,11 +4244,11 @@
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>9014</wp:post_id>
-<wp:post_date>2026-12-24 12:11:48</wp:post_date>
-<wp:post_date_gmt>2026-12-24 01:11:48</wp:post_date_gmt>
+<wp:post_date>2026-12-26 12:31:54</wp:post_date>
+<wp:post_date_gmt>2026-12-26 01:31:54</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
-<wp:post_name><![CDATA[student-visa-australia]]></wp:post_name>
+<wp:post_name><![CDATA[student-visa-australia-old]]></wp:post_name>
 <wp:status>publish</wp:status>
 <wp:post_parent>0</wp:post_parent>
 <wp:menu_order>13</wp:menu_order>
@@ -4260,7 +4260,7 @@
 <wp:postmeta><wp:meta_key>rank_math_focus_keyword</wp:meta_key><wp:meta_value><![CDATA[student visa Australia]]></wp:meta_value></wp:postmeta>
 </item>
 <item>
-<title><![CDATA[Study in Australia from Nepal]]></title>
+<title><![CDATA[Study in Australia from Nepal (earlier design)]]></title>
 <dc:creator><![CDATA[admin]]></dc:creator>
 <description></description>
 <content:encoded><![CDATA[<!-- wp:group {"align":"full","className":"cedu-page-hero","style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}}},"layout":{"type":"constrained","contentSize":"880px"}} -->
@@ -4766,11 +4766,11 @@
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>9015</wp:post_id>
-<wp:post_date>2026-12-24 12:11:48</wp:post_date>
-<wp:post_date_gmt>2026-12-24 01:11:48</wp:post_date_gmt>
+<wp:post_date>2026-12-26 12:31:54</wp:post_date>
+<wp:post_date_gmt>2026-12-26 01:31:54</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
-<wp:post_name><![CDATA[study-in-australia-from-nepal]]></wp:post_name>
+<wp:post_name><![CDATA[study-in-australia-from-nepal-old]]></wp:post_name>
 <wp:status>publish</wp:status>
 <wp:post_parent>0</wp:post_parent>
 <wp:menu_order>14</wp:menu_order>
@@ -5026,8 +5026,8 @@
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>9016</wp:post_id>
-<wp:post_date>2026-12-24 12:11:48</wp:post_date>
-<wp:post_date_gmt>2026-12-24 01:11:48</wp:post_date_gmt>
+<wp:post_date>2026-12-26 12:31:54</wp:post_date>
+<wp:post_date_gmt>2026-12-26 01:31:54</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name><![CDATA[485-temporary-graduate-visa]]></wp:post_name>
@@ -5442,8 +5442,8 @@
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>9017</wp:post_id>
-<wp:post_date>2026-12-24 12:11:48</wp:post_date>
-<wp:post_date_gmt>2026-12-24 01:11:48</wp:post_date_gmt>
+<wp:post_date>2026-12-26 12:31:54</wp:post_date>
+<wp:post_date_gmt>2026-12-26 01:31:54</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name><![CDATA[ielts-pte-classes]]></wp:post_name>
@@ -5668,8 +5668,8 @@
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>9018</wp:post_id>
-<wp:post_date>2026-12-24 12:11:48</wp:post_date>
-<wp:post_date_gmt>2026-12-24 01:11:48</wp:post_date_gmt>
+<wp:post_date>2026-12-26 12:31:54</wp:post_date>
+<wp:post_date_gmt>2026-12-26 01:31:54</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name><![CDATA[overseas-student-health-cover]]></wp:post_name>
@@ -6146,8 +6146,8 @@
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>9019</wp:post_id>
-<wp:post_date>2026-12-24 12:11:48</wp:post_date>
-<wp:post_date_gmt>2026-12-24 01:11:48</wp:post_date_gmt>
+<wp:post_date>2026-12-26 12:31:54</wp:post_date>
+<wp:post_date_gmt>2026-12-26 01:31:54</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name><![CDATA[onshore-visa-assistance]]></wp:post_name>
@@ -6414,8 +6414,8 @@
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>9020</wp:post_id>
-<wp:post_date>2026-12-24 12:11:48</wp:post_date>
-<wp:post_date_gmt>2026-12-24 01:11:48</wp:post_date_gmt>
+<wp:post_date>2026-12-26 12:31:54</wp:post_date>
+<wp:post_date_gmt>2026-12-26 01:31:54</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name><![CDATA[other-visas]]></wp:post_name>
@@ -6718,8 +6718,8 @@
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>9021</wp:post_id>
-<wp:post_date>2026-12-24 12:11:48</wp:post_date>
-<wp:post_date_gmt>2026-12-24 01:11:48</wp:post_date_gmt>
+<wp:post_date>2026-12-26 12:31:54</wp:post_date>
+<wp:post_date_gmt>2026-12-26 01:31:54</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name><![CDATA[services]]></wp:post_name>
@@ -6962,8 +6962,8 @@
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>9022</wp:post_id>
-<wp:post_date>2026-12-24 12:11:48</wp:post_date>
-<wp:post_date_gmt>2026-12-24 01:11:48</wp:post_date_gmt>
+<wp:post_date>2026-12-26 12:31:54</wp:post_date>
+<wp:post_date_gmt>2026-12-26 01:31:54</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name><![CDATA[about]]></wp:post_name>
@@ -7104,8 +7104,8 @@
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>9023</wp:post_id>
-<wp:post_date>2026-12-24 12:11:48</wp:post_date>
-<wp:post_date_gmt>2026-12-24 01:11:48</wp:post_date_gmt>
+<wp:post_date>2026-12-26 12:31:54</wp:post_date>
+<wp:post_date_gmt>2026-12-26 01:31:54</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name><![CDATA[contact]]></wp:post_name>
@@ -7308,8 +7308,8 @@
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>9024</wp:post_id>
-<wp:post_date>2026-12-24 12:11:48</wp:post_date>
-<wp:post_date_gmt>2026-12-24 01:11:48</wp:post_date_gmt>
+<wp:post_date>2026-12-26 12:31:54</wp:post_date>
+<wp:post_date_gmt>2026-12-26 01:31:54</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name><![CDATA[book-appointment]]></wp:post_name>
@@ -7636,8 +7636,8 @@
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>9025</wp:post_id>
-<wp:post_date>2026-12-24 12:11:48</wp:post_date>
-<wp:post_date_gmt>2026-12-24 01:11:48</wp:post_date_gmt>
+<wp:post_date>2026-12-26 12:31:54</wp:post_date>
+<wp:post_date_gmt>2026-12-26 01:31:54</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name><![CDATA[kathmandu]]></wp:post_name>
@@ -7968,8 +7968,8 @@
 <!-- /wp:group -->]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>9026</wp:post_id>
-<wp:post_date>2026-12-24 12:11:48</wp:post_date>
-<wp:post_date_gmt>2026-12-24 01:11:48</wp:post_date_gmt>
+<wp:post_date>2026-12-26 12:31:54</wp:post_date>
+<wp:post_date_gmt>2026-12-26 01:31:54</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
 <wp:post_name><![CDATA[pokhara]]></wp:post_name>
@@ -7984,7 +7984,7 @@
 <wp:postmeta><wp:meta_key>rank_math_focus_keyword</wp:meta_key><wp:meta_value><![CDATA[education consultancy in Pokhara]]></wp:meta_value></wp:postmeta>
 </item>
 <item>
-<title><![CDATA[482 visa (new design)]]></title>
+<title><![CDATA[482 Skills in Demand Visa]]></title>
 <dc:creator><![CDATA[admin]]></dc:creator>
 <description></description>
 <content:encoded><![CDATA[<!-- wp:group {"tagName":"section","align":"full","className":"cj cv-hero","layout":{"type":"default"}} -->
@@ -8365,11 +8365,11 @@
 ]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>9027</wp:post_id>
-<wp:post_date>2026-12-24 12:11:48</wp:post_date>
-<wp:post_date_gmt>2026-12-24 01:11:48</wp:post_date_gmt>
+<wp:post_date>2026-12-26 12:31:54</wp:post_date>
+<wp:post_date_gmt>2026-12-26 01:31:54</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
-<wp:post_name><![CDATA[482-visa-new]]></wp:post_name>
+<wp:post_name><![CDATA[482-skills-in-demand-visa]]></wp:post_name>
 <wp:status>publish</wp:status>
 <wp:post_parent>0</wp:post_parent>
 <wp:menu_order>26</wp:menu_order>
@@ -8382,7 +8382,7 @@
 <wp:postmeta><wp:meta_key>_wp_page_template</wp:meta_key><wp:meta_value><![CDATA[page-visa]]></wp:meta_value></wp:postmeta>
 </item>
 <item>
-<title><![CDATA[494 visa (new design)]]></title>
+<title><![CDATA[494 Regional Visa]]></title>
 <dc:creator><![CDATA[admin]]></dc:creator>
 <description></description>
 <content:encoded><![CDATA[<!-- wp:group {"tagName":"section","align":"full","className":"cj cv-hero","layout":{"type":"default"}} -->
@@ -8825,11 +8825,11 @@
 ]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>9028</wp:post_id>
-<wp:post_date>2026-12-24 12:11:48</wp:post_date>
-<wp:post_date_gmt>2026-12-24 01:11:48</wp:post_date_gmt>
+<wp:post_date>2026-12-26 12:31:54</wp:post_date>
+<wp:post_date_gmt>2026-12-26 01:31:54</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
-<wp:post_name><![CDATA[494-visa-new]]></wp:post_name>
+<wp:post_name><![CDATA[494-regional-visa]]></wp:post_name>
 <wp:status>publish</wp:status>
 <wp:post_parent>0</wp:post_parent>
 <wp:menu_order>27</wp:menu_order>
@@ -8842,7 +8842,7 @@
 <wp:postmeta><wp:meta_key>_wp_page_template</wp:meta_key><wp:meta_value><![CDATA[page-visa]]></wp:meta_value></wp:postmeta>
 </item>
 <item>
-<title><![CDATA[186 visa (new design)]]></title>
+<title><![CDATA[186 Employer Nomination Scheme]]></title>
 <dc:creator><![CDATA[admin]]></dc:creator>
 <description></description>
 <content:encoded><![CDATA[<!-- wp:group {"tagName":"section","align":"full","className":"cj cv-hero","layout":{"type":"default"}} -->
@@ -9281,11 +9281,11 @@
 ]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>9029</wp:post_id>
-<wp:post_date>2026-12-24 12:11:48</wp:post_date>
-<wp:post_date_gmt>2026-12-24 01:11:48</wp:post_date_gmt>
+<wp:post_date>2026-12-26 12:31:54</wp:post_date>
+<wp:post_date_gmt>2026-12-26 01:31:54</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
-<wp:post_name><![CDATA[186-visa-new]]></wp:post_name>
+<wp:post_name><![CDATA[186-employer-nomination-scheme]]></wp:post_name>
 <wp:status>publish</wp:status>
 <wp:post_parent>0</wp:post_parent>
 <wp:menu_order>28</wp:menu_order>
@@ -9298,7 +9298,7 @@
 <wp:postmeta><wp:meta_key>_wp_page_template</wp:meta_key><wp:meta_value><![CDATA[page-visa]]></wp:meta_value></wp:postmeta>
 </item>
 <item>
-<title><![CDATA[407 visa (new design)]]></title>
+<title><![CDATA[407 Training Visa]]></title>
 <dc:creator><![CDATA[admin]]></dc:creator>
 <description></description>
 <content:encoded><![CDATA[<!-- wp:group {"tagName":"section","align":"full","className":"cj cv-hero","layout":{"type":"default"}} -->
@@ -9741,11 +9741,11 @@
 ]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>9030</wp:post_id>
-<wp:post_date>2026-12-24 12:11:48</wp:post_date>
-<wp:post_date_gmt>2026-12-24 01:11:48</wp:post_date_gmt>
+<wp:post_date>2026-12-26 12:31:54</wp:post_date>
+<wp:post_date_gmt>2026-12-26 01:31:54</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
-<wp:post_name><![CDATA[407-visa-new]]></wp:post_name>
+<wp:post_name><![CDATA[407-training-visa]]></wp:post_name>
 <wp:status>publish</wp:status>
 <wp:post_parent>0</wp:post_parent>
 <wp:menu_order>29</wp:menu_order>
@@ -9758,7 +9758,7 @@
 <wp:postmeta><wp:meta_key>_wp_page_template</wp:meta_key><wp:meta_value><![CDATA[page-visa]]></wp:meta_value></wp:postmeta>
 </item>
 <item>
-<title><![CDATA[Employers (new design)]]></title>
+<title><![CDATA[Sponsor Skilled Workers]]></title>
 <dc:creator><![CDATA[admin]]></dc:creator>
 <description></description>
 <content:encoded><![CDATA[<!-- wp:group {"tagName":"section","align":"full","className":"cj cv-hero","layout":{"type":"default"}} -->
@@ -10209,11 +10209,11 @@
 ]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>9031</wp:post_id>
-<wp:post_date>2026-12-24 12:11:48</wp:post_date>
-<wp:post_date_gmt>2026-12-24 01:11:48</wp:post_date_gmt>
+<wp:post_date>2026-12-26 12:31:54</wp:post_date>
+<wp:post_date_gmt>2026-12-26 01:31:54</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
-<wp:post_name><![CDATA[employers-new]]></wp:post_name>
+<wp:post_name><![CDATA[employers]]></wp:post_name>
 <wp:status>publish</wp:status>
 <wp:post_parent>0</wp:post_parent>
 <wp:menu_order>30</wp:menu_order>
@@ -10226,7 +10226,7 @@
 <wp:postmeta><wp:meta_key>_wp_page_template</wp:meta_key><wp:meta_value><![CDATA[page-visa]]></wp:meta_value></wp:postmeta>
 </item>
 <item>
-<title><![CDATA[DAMA (new design)]]></title>
+<title><![CDATA[DAMA]]></title>
 <dc:creator><![CDATA[admin]]></dc:creator>
 <description></description>
 <content:encoded><![CDATA[<!-- wp:group {"tagName":"section","align":"full","className":"cj cv-hero","layout":{"type":"default"}} -->
@@ -10811,11 +10811,11 @@
 ]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>9032</wp:post_id>
-<wp:post_date>2026-12-24 12:11:48</wp:post_date>
-<wp:post_date_gmt>2026-12-24 01:11:48</wp:post_date_gmt>
+<wp:post_date>2026-12-26 12:31:54</wp:post_date>
+<wp:post_date_gmt>2026-12-26 01:31:54</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
-<wp:post_name><![CDATA[dama-new]]></wp:post_name>
+<wp:post_name><![CDATA[dama]]></wp:post_name>
 <wp:status>publish</wp:status>
 <wp:post_parent>0</wp:post_parent>
 <wp:menu_order>31</wp:menu_order>
@@ -10828,7 +10828,7 @@
 <wp:postmeta><wp:meta_key>_wp_page_template</wp:meta_key><wp:meta_value><![CDATA[page-visa]]></wp:meta_value></wp:postmeta>
 </item>
 <item>
-<title><![CDATA[Student visa (new design)]]></title>
+<title><![CDATA[Student Visa (Subclass 500)]]></title>
 <dc:creator><![CDATA[admin]]></dc:creator>
 <description></description>
 <content:encoded><![CDATA[<!-- wp:group {"tagName":"section","align":"full","className":"cj cv-hero","layout":{"type":"default"}} -->
@@ -11379,11 +11379,11 @@
 ]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>9033</wp:post_id>
-<wp:post_date>2026-12-24 12:11:48</wp:post_date>
-<wp:post_date_gmt>2026-12-24 01:11:48</wp:post_date_gmt>
+<wp:post_date>2026-12-26 12:31:54</wp:post_date>
+<wp:post_date_gmt>2026-12-26 01:31:54</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
-<wp:post_name><![CDATA[student-visa-new]]></wp:post_name>
+<wp:post_name><![CDATA[student-visa-australia]]></wp:post_name>
 <wp:status>publish</wp:status>
 <wp:post_parent>0</wp:post_parent>
 <wp:menu_order>32</wp:menu_order>
@@ -11396,7 +11396,7 @@
 <wp:postmeta><wp:meta_key>_wp_page_template</wp:meta_key><wp:meta_value><![CDATA[page-visa]]></wp:meta_value></wp:postmeta>
 </item>
 <item>
-<title><![CDATA[Study from Nepal (new design)]]></title>
+<title><![CDATA[Study in Australia from Nepal]]></title>
 <dc:creator><![CDATA[admin]]></dc:creator>
 <description></description>
 <content:encoded><![CDATA[<!-- wp:group {"tagName":"section","align":"full","className":"cj cv-hero","layout":{"type":"default"}} -->
@@ -11991,11 +11991,11 @@
 ]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
 <wp:post_id>9034</wp:post_id>
-<wp:post_date>2026-12-24 12:11:48</wp:post_date>
-<wp:post_date_gmt>2026-12-24 01:11:48</wp:post_date_gmt>
+<wp:post_date>2026-12-26 12:31:54</wp:post_date>
+<wp:post_date_gmt>2026-12-26 01:31:54</wp:post_date_gmt>
 <wp:comment_status>closed</wp:comment_status>
 <wp:ping_status>closed</wp:ping_status>
-<wp:post_name><![CDATA[study-from-nepal-new]]></wp:post_name>
+<wp:post_name><![CDATA[study-in-australia-from-nepal]]></wp:post_name>
 <wp:status>publish</wp:status>
 <wp:post_parent>0</wp:post_parent>
 <wp:menu_order>33</wp:menu_order>
